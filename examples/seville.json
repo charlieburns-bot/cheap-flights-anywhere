@@ -1,0 +1,17 @@
+{
+  "watches": [
+    {
+      "id": "lisbon-example",
+      "title": "Lisbon from Seville — example",
+      "origin": "SVQ,XRY,AGP",
+      "destination": "LIS",
+      "depart_from": "2027-04-22",
+      "depart_to": "2027-04-23",
+      "return_from": "2027-04-25",
+      "return_to": "2027-04-26",
+      "nonstop": true,
+      "priority": true,
+      "max_price": 65
+    }
+  ]
+}

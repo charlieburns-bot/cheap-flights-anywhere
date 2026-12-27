@@ -1,0 +1,5 @@
+__pycache__/
+*.py[cod]
+.env
+flight-watch-state.json
+*.local.json
